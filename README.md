@@ -1,48 +1,224 @@
 <div align="center">
 
-# 👋 Привет! Я Ольга Дегтярева, Fullstack Developer
+# 👋 Привет! Я Ольга Дегтярева
 
-![GitHub Stats](https://img.shields.io/badge/Stars-0-lightgrey?style=for-the-badge&logo=github&logoColor=white)
-![Commits](https://img.shields.io/badge/Commits-50%2B-blue?style=for-the-badge&logo=git&logoColor=white)
----
+**Fullstack Developer (Java Spring Boot + React)**
 
-**💻 Мои навыки:**
-
-### 🖥️ Языки программирования
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### ⚛️ Frontend
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-
-### 🤖 AI/ML
-![GPT-4o-mini](https://img.shields.io/badge/GPT--4o--mini-10A37F?style=for-the-badge&logo=openai&logoColor=white)
-
-### 🔧 Backend & Tools
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+[![Telegram](https://img.shields.io/badge/Telegram-@Olga_O_DEG-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Olga_O_DEG)
+[![GitHub](https://img.shields.io/badge/GitHub-degtuareva-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/degtuareva)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=flat-square&logo=githubpages&logoColor=white)](https://degtuareva.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Olga_Degtyareva-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/olga-degtyareva-455471370/)
 
 ---
 
-**🔥 Мои проекты:**
+### 💻 Технологии
 
-| **User Service** | **Message Service** | **GAME** | **CreditCalculator** |
-|---|---|---|---|
-| [GitHub](https://github.com/degtuareva/user-service) | [GitHub](https://github.com/degtuareva/message-service) | [Демо](https://degtuareva.github.io/GAME/) | [GitHub](https://github.com/degtuareva/creditCalculator.git) |
-| ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white) | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white) | 
-
-| **Telegram Bot** | **GPT Tutor** | **Pizza Constructor** |
-|---|---|---|
-| [GitHub](https://github.com/degtuareva/java-bot-homework-1) | [GitHub](https://github.com/degtuareva/java-ai-tutor) | [GitHub](https://github.com/degtuareva/pizza) |
-| GPT-4o-mini + Java | Java + React + GPT | Интерактивный JS |
-
----
-
-[![GitHub followers](https://img.shields.io/github/followers/degtuareva?label=Followers&style=social)](https://github.com/degtuareva)
-[![Profile views](https://komarev.com/ghpvc/?username=degtuareva&style=flat-square)](https://github.com/degtuareva)
+![Java](https://img.shields.io/badge/Java_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 </div>
 
-🌟 **Обо мне:** Fullstack разработчик (Java/Spring Boot + React + JavaScript). Интегрирую GPT-4o-mini в Telegram боты и веб-приложения.
+---
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=Fullstack+Dev;React+%2B+Java;GPT-4o-mini;Telegram+Bots&font=Fira%20Code&pause=1000)]()
+## 🌟 Обо мне
+
+Fullstack-разработчик с фокусом на **Java Spring Boot** и **React**.
+
+Разрабатываю REST API, веб-приложения и Telegram-ботов: от проектирования структуры базы данных и backend-логики до создания React-интерфейса, тестирования API и контейнеризации через Docker.
+
+Имею практический опыт разработки pet-проектов на Java 17, Spring Boot, PostgreSQL и React, включая Telegram-бота с Mini App и интеграцией OpenAI GPT-4o-mini.
+
+---
+
+## 🔥 Мои проекты
+
+### 💳 Credit Telegram Bot + Mini App
+
+**Java 17, Spring Boot, PostgreSQL, React, Telegram Bot API, Docker**
+
+Telegram-бот и Telegram Mini App для расчёта графиков погашения кредита, сравнения кредитных предложений, сохранения истории расчётов и просмотра менеджерской аналитики.
+
+**Что реализовано:**
+
+- Пошаговый диалог с пользователем в Telegram.
+- Расчёт графиков погашения кредита.
+- Сравнение кредитных предложений.
+- Сохранение истории расчётов в PostgreSQL.
+- Менеджерская аналитика.
+- Telegram Mini App на React.
+- Взаимодействие Mini App с REST API на Spring Boot.
+- Общая бизнес-логика расчётов и общее хранилище данных для бота и Mini App.
+
+**Архитектура:**
+
+```text
+Telegram Bot / React Mini App
+            ↓
+   Spring Boot REST API
+            ↓
+        PostgreSQL
+```
+
+[📂 Исходный код](https://github.com/degtuareva/credit-telegram-bot)
+
+---
+
+### 👤 User Service
+
+**Java 17, Spring Boot, Spring Security, JWT, PostgreSQL, Docker**
+
+Сервис пользователей с REST API, регистрацией, авторизацией и JWT-аутентификацией.
+
+- Разработала REST API для управления пользователями.
+- Реализовала регистрацию, авторизацию и JWT-аутентификацию.
+- Использовала Spring Data JPA / Hibernate для работы с PostgreSQL.
+- Написала unit- и интеграционные тесты на JUnit 5 и Mockito.
+- Контейнеризовала приложение с помощью Docker.
+
+[📂 Исходный код](https://github.com/degtuareva/user-service)
+
+---
+
+### 💬 Message Service
+
+**Java 17, Spring Boot, PostgreSQL, Docker**
+
+Сервис для обмена сообщениями с REST API и хранением данных в PostgreSQL.
+
+- Разработала REST API для обмена сообщениями.
+- Реализовала сохранение и получение данных из PostgreSQL.
+- Настроила Docker-контейнеризацию сервиса.
+- Протестировала основные сценарии работы API.
+
+[📂 Исходный код](https://github.com/degtuareva/message-service)
+
+---
+
+### 🤖 AI Tutor
+
+**React, Java 17, Spring Boot, OpenAI GPT-4o-mini**
+
+Веб-приложение-репетитор с React-интерфейсом, Spring Boot backend и интеграцией OpenAI GPT-4o-mini.
+
+- Разработала React-интерфейс веб-приложения.
+- Создала backend на Spring Boot с REST API.
+- Интегрировала OpenAI GPT-4o-mini.
+- Реализовала обработку пользовательских запросов и ошибок API.
+- Протестировала сценарии взаимодействия frontend и backend.
+
+[📂 Исходный код](https://github.com/degtuareva/java-ai-tutor)
+
+---
+
+### 🤖 Telegram GPT Bot
+
+**Java, OpenAI GPT-4o-mini, Telegram Bot API**
+
+Telegram-бот с интеграцией OpenAI GPT-4o-mini.
+
+- Разработала Telegram-бота на Java.
+- Интегрировала OpenAI GPT-4o-mini.
+- Реализовала обработку пользовательских запросов.
+- Добавила обработку ошибок и некорректного ввода.
+
+[📂 Исходный код](https://github.com/degtuareva/java-bot-homework-1)
+
+---
+
+### 🧮 Credit Calculator
+
+**Java**
+
+Консольное приложение для расчёта кредитных платежей, которое стало основой для развития Credit Telegram Bot + Mini App.
+
+[📂 Исходный код](https://github.com/degtuareva/creditCalculator)
+
+---
+
+### 🎮 Другие проекты
+
+| Проект | Описание | Ссылка |
+|---|---|---|
+| GAME | Игра на JavaScript | [Демо](https://degtuareva.github.io/GAME/) |
+| Pizza Constructor | Интерактивный конструктор пиццы на JavaScript | [GitHub](https://github.com/degtuareva/pizza) |
+
+---
+
+## 🛠️ Навыки
+
+### Backend и API
+
+- Java 17
+- Spring Boot
+- Spring Security
+- JWT-аутентификация
+- REST API
+- JSON
+- Hibernate / JPA
+- Spring Data JPA
+- Валидация данных
+- Обработка ошибок
+- Swagger / OpenAPI
+- Telegram Bot API
+- OpenAI API
+
+### Базы данных
+
+- PostgreSQL
+- SQL
+- Проектирование таблиц и связей
+- CRUD-операции
+- Проверка данных SQL-запросами
+
+### Frontend
+
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Работа с формами
+- Обработка состояний
+- Запросы к REST API
+- Telegram Mini App
+
+### Тестирование
+
+- JUnit 5
+- Mockito
+- Интеграционные тесты
+- Функциональное тестирование собственных приложений
+- Тестирование REST API через Postman
+- Проверка авторизации, форм, ошибок и сохранения данных
+
+### Инструменты и DevOps
+
+- Docker
+- Docker Compose
+- Git
+- GitHub
+- GitLab
+- Maven
+- Gradle
+- IntelliJ IDEA
+- Visual Studio Code
+- Postman
+- Swagger / OpenAPI
+
+---
+
+## 📫 Контакты
+
+- Telegram: [@Olga_O_DEG](https://t.me/Olga_O_DEG)
+- Email: olga.olegovna.603@list.ru
+- LinkedIn: [Olga Degtyareva](https://www.linkedin.com/in/olga-degtyareva-455471370/)
+- Портфолио: https://degtuareva.github.io/portfolio/
+
+</div>
