@@ -37,6 +37,7 @@ Fullstack-разработчик с фокусом на **Java Spring Boot** и 
 Разрабатываю REST API, веб-приложения и Telegram-ботов: от проектирования структуры базы данных и backend-логики до создания React-интерфейса, тестирования API и контейнеризации через Docker.
 
 Имею практический опыт разработки pet-проектов на Java 17, Spring Boot, PostgreSQL и React, включая Telegram-бота с Mini App и интеграцией OpenAI GPT-4o-mini.
+
   Имею опыт разработки нативных Android-приложений на Java с использованием Retrofit, Room и Material Design.
 
 ---
