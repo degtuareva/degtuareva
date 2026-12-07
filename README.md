@@ -101,7 +101,7 @@ Spring Boot Backend
 ```
 [📂 Исходный код](https://github.com/degtuareva/Android.git)
 
-```
+---
 
 ### 👤 User Service
 
@@ -114,7 +114,7 @@ Spring Boot Backend
 - Использовала Spring Data JPA / Hibernate для работы с PostgreSQL.
 - Написала unit- и интеграционные тесты на JUnit 5 и Mockito.
 - Контейнеризовала приложение с помощью Docker.
-```
+  
 
 [📂 Исходный код](https://github.com/degtuareva/user-service)
 
