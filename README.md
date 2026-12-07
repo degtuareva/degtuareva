@@ -101,7 +101,7 @@ Spring Boot Backend
       ↓
    PostgreSQL
 ```
-[📂 Исходный код](https://github.com/degtuareva/Android.git)
+[📂 Исходный код](https://github.com/degtuareva/My_First_Android_Launcher)
 
 ---
 
