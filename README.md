@@ -98,6 +98,7 @@ Android App (Java)
 Spring Boot Backend
       ↓
    PostgreSQL
+```
 [📂 Исходный код](https://github.com/degtuareva/Android.git)
 
 ```
