@@ -18,6 +18,8 @@
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Room](https://img.shields.io/badge/Room-3DDC84?style=flat-square&logo=sqlite&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
@@ -68,6 +70,35 @@ Telegram Bot / React Mini App
 ```
 
 [📂 Исходный код](https://github.com/degtuareva/credit-telegram-bot)
+
+---
+### 📱 Credit Calculator Android
+
+**Java, Android Studio, Retrofit, Room, Material Design 3**
+
+Нативное Android-приложение для расчёта кредитов, просмотра истории и досрочного погашения. Является частью экосистемы Credit Telegram Bot и использует общий REST API.
+
+**Что реализовано:**
+
+- Расчёт аннуитетных и дифференцированных платежей с валидацией ввода.
+- Детальная таблица графика платежей (RecyclerView).
+- Локальная база данных для истории расчётов (Room/SQLite).
+- Синхронизация истории с сервером через REST API (Retrofit).
+- Экран досрочного погашения с расчётом экономии.
+- Авторизация пользователей (JWT) и сохранение токена.
+- Полная поддержка тёмной темы (Material Design 3).
+
+**Архитектура:**
+
+```text
+Android App (Java)
+      ↓
+  Retrofit (REST)
+      ↓
+Spring Boot Backend
+      ↓
+   PostgreSQL
+[📂 Исходный код](https://github.com/degtuareva/Android.git)
 
 ---
 
