@@ -330,5 +330,5 @@ LinkedIn: Olga Degtyareva
 
 Портфолио: https://degtuareva.github.io/portfolio/
 
-</div> ```
+</div>
 
