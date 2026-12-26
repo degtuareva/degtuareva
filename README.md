@@ -331,5 +331,4 @@ LinkedIn: Olga Degtyareva
 Портфолио: https://degtuareva.github.io/portfolio/
 
 </div> ```
-всё должно быть в порядке.
 
