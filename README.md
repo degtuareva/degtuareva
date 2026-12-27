@@ -82,7 +82,8 @@ Telegram Bot / React Mini App / Android App
 [📂 Исходный код](https://github.com/degtuareva/credit-telegram-bot)
 
 📱 Credit Calculator Android
-https://github.com/degtuareva/My_First_Android_Launcher/actions/workflows/android.yml/badge.svg
+
+![Android CI](https://github.com/degtuareva/My_First_Android_Launcher/actions/workflows/android.yml/badge.svg)
 
 Java, Android Studio, Retrofit, Room, Hilt, Material Design 3, FCM
 
