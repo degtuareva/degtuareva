@@ -1,4 +1,5 @@
 
+markdown
 <div align="center">
 
 # 👋 Привет! Я Ольга Дегтярева
@@ -330,5 +331,4 @@ LinkedIn: Olga Degtyareva
 
 Портфолио: https://degtuareva.github.io/portfolio/
 
-</div>
-
+</div> ```
