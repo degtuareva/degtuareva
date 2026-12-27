@@ -75,7 +75,7 @@ Telegram Bot / React Mini App / Android App
    Spring Boot REST API
             ↓
         PostgreSQL
-        ```
+ ```
         
 [📂 Исходный код]
 
