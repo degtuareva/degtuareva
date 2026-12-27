@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # 👋 Привет! Я Ольга Дегтярева
@@ -75,12 +76,13 @@ Telegram Bot / React Mini App / Android App
    Spring Boot REST API
             ↓
         PostgreSQL
- ```
         
-[📂 Исходный код]
+ ```   
+ 
+[📂 Исходный код](https://github.com/degtuareva/credit-telegram-bot)
 
 📱 Credit Calculator Android
-(https://github.com/degtuareva/My_First_Android_Launcher/actions/workflows/android.yml/badge.svg)
+https://github.com/degtuareva/My_First_Android_Launcher/actions/workflows/android.yml/badge.svg
 
 Java, Android Studio, Retrofit, Room, Hilt, Material Design 3, FCM
 
@@ -124,8 +126,10 @@ Android App (Java)
 Spring Boot Backend
       ↓
    PostgreSQL
-   ```
-📂 Исходный код
+   
+ ```
+  ``` 
+[📂 Исходный код](https://github.com/degtuareva/My_First_Android_Launcher)
 
 👤 User Service
 Java 21, Spring Boot, Spring Security, JWT, PostgreSQL, Docker
@@ -142,7 +146,9 @@ Java 21, Spring Boot, Spring Security, JWT, PostgreSQL, Docker
 
 Контейнеризовала приложение с помощью Docker.
 
-📂 Исходный код
+```
+
+[📂 Исходный код](https://github.com/degtuareva/user-service)
 
 💬 Message Service
 Java 21, Spring Boot, PostgreSQL, Docker
@@ -157,7 +163,9 @@ Java 21, Spring Boot, PostgreSQL, Docker
 
 Протестировала основные сценарии работы API.
 
-📂 Исходный код
+```
+
+[📂 Исходный код](https://github.com/degtuareva/message-service)
 
 🤖 AI Tutor
 React, Java 21, Spring Boot, OpenAI GPT-4o-mini
@@ -174,7 +182,9 @@ React, Java 21, Spring Boot, OpenAI GPT-4o-mini
 
 Протестировала сценарии взаимодействия frontend и backend.
 
-📂 Исходный код
+```
+
+[📂 Исходный код](https://github.com/degtuareva/java-ai-tutor)
 
 🤖 Telegram GPT Bot
 Java, OpenAI GPT-4o-mini, Telegram Bot API
@@ -189,14 +199,17 @@ Telegram-бот с интеграцией OpenAI GPT-4o-mini.
 
 Добавила обработку ошибок и некорректного ввода.
 
-📂 Исходный код
+```
+
+[📂 Исходный код](https://github.com/degtuareva/java-bot-homework-1)
 
 🧮 Credit Calculator
 Java
 
 Консольное приложение для расчёта кредитных платежей, которое стало основой для развития Credit Telegram Bot + Mini App.
+```
 
-📂 Исходный код
+[📂 Исходный код](https://github.com/degtuareva/creditCalculator)
 
 🎮 Другие проекты
 Проект	Описание	Ссылка
@@ -332,4 +345,4 @@ LinkedIn: Olga Degtyareva
 
 Портфолио: https://degtuareva.github.io/portfolio/
 
-</div> ```
+</div> 
