@@ -75,7 +75,7 @@ Telegram Bot / React Mini App / Android App
             ↓
    Spring Boot REST API
             ↓
-        PostgreSQL
+        PostgreSQL   
         
  ```   
  
@@ -118,17 +118,16 @@ CI/CD на GitHub Actions (тесты + сборка APK).
 
 Архитектура:
 
-text
+```text
 Android App (Java)
       ↓
   Retrofit (REST)
       ↓
 Spring Boot Backend
       ↓
-   PostgreSQL
-   
+   PostgreSQL   
  ```
-  ``` 
+
 [📂 Исходный код](https://github.com/degtuareva/My_First_Android_Launcher)
 
 👤 User Service
@@ -146,8 +145,6 @@ Java 21, Spring Boot, Spring Security, JWT, PostgreSQL, Docker
 
 Контейнеризовала приложение с помощью Docker.
 
-```
-
 [📂 Исходный код](https://github.com/degtuareva/user-service)
 
 💬 Message Service
@@ -163,7 +160,6 @@ Java 21, Spring Boot, PostgreSQL, Docker
 
 Протестировала основные сценарии работы API.
 
-```
 
 [📂 Исходный код](https://github.com/degtuareva/message-service)
 
@@ -182,7 +178,6 @@ React, Java 21, Spring Boot, OpenAI GPT-4o-mini
 
 Протестировала сценарии взаимодействия frontend и backend.
 
-```
 
 [📂 Исходный код](https://github.com/degtuareva/java-ai-tutor)
 
@@ -199,7 +194,6 @@ Telegram-бот с интеграцией OpenAI GPT-4o-mini.
 
 Добавила обработку ошибок и некорректного ввода.
 
-```
 
 [📂 Исходный код](https://github.com/degtuareva/java-bot-homework-1)
 
@@ -207,7 +201,6 @@ Telegram-бот с интеграцией OpenAI GPT-4o-mini.
 Java
 
 Консольное приложение для расчёта кредитных платежей, которое стало основой для развития Credit Telegram Bot + Mini App.
-```
 
 [📂 Исходный код](https://github.com/degtuareva/creditCalculator)
 
