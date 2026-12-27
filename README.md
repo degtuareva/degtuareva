@@ -77,6 +77,8 @@ Telegram Bot / React Mini App / Android App
    Spring Boot REST API
             ↓
         PostgreSQL
+        ```
+        
 📂 Исходный код
 
 📱 Credit Calculator Android
@@ -124,6 +126,7 @@ Android App (Java)
 Spring Boot Backend
       ↓
    PostgreSQL
+   ```
 📂 Исходный код
 
 👤 User Service
