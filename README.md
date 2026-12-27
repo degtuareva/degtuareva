@@ -1,5 +1,3 @@
-
-markdown
 <div align="center">
 
 # 👋 Привет! Я Ольга Дегтярева
@@ -79,10 +77,10 @@ Telegram Bot / React Mini App / Android App
         PostgreSQL
         ```
         
-📂 Исходный код
+[📂 Исходный код]
 
 📱 Credit Calculator Android
-https://github.com/degtuareva/My_First_Android_Launcher/actions/workflows/android.yml/badge.svg
+(https://github.com/degtuareva/My_First_Android_Launcher/actions/workflows/android.yml/badge.svg)
 
 Java, Android Studio, Retrofit, Room, Hilt, Material Design 3, FCM
 
