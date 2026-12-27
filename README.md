@@ -205,138 +205,104 @@ Java
 
 [📂 Исходный код](https://github.com/degtuareva/creditCalculator)
 
-🎮 Другие проекты
-Проект	Описание	Ссылка
-GAME	Игра на JavaScript	Демо
-Pizza Constructor	Интерактивный конструктор пиццы на JavaScript	GitHub
-🛠️ Навыки
-Backend и API
-Java 21
 
-Spring Boot
+[📂 Исходный код](https://github.com/degtuareva/creditCalculator)
 
-Spring Security
+---
 
-JWT-аутентификация
+### 🎮 Другие проекты
 
-REST API
+| Проект | Описание | Ссылка |
+|---|---|---|
+| GAME | Игра на JavaScript | [Демо](https://degtuareva.github.io/GAME/) |
+| Pizza Constructor | Интерактивный конструктор пиццы на JavaScript | [GitHub](https://github.com/degtuareva/pizza) |
 
-JSON
+---
 
-Hibernate / JPA
+## 🛠️ Навыки
 
-Spring Data JPA
+### Backend и API
 
-Валидация данных
+- Java 21
+- Spring Boot
+- Spring Security
+- JWT-аутентификация
+- REST API
+- JSON
+- Hibernate / JPA
+- Spring Data JPA
+- Валидация данных
+- Обработка ошибок
+- Swagger / OpenAPI
+- Telegram Bot API
+- OpenAI API
 
-Обработка ошибок
+### Базы данных
 
-Swagger / OpenAPI
+- PostgreSQL
+- SQL
+- Проектирование таблиц и связей
+- CRUD-операции
+- Проверка данных SQL-запросами
 
-Telegram Bot API
+### Мобильная разработка
 
-OpenAI API
+- Android (Java)
+- Android Studio
+- XML Layouts
+- Material Design 3
+- RecyclerView
+- Room (SQLite)
+- Retrofit
+- Hilt (Dagger)
+- FCM (Firebase Cloud Messaging)
+- BiometricPrompt
+- MPAndroidChart
+- SharedPreferences
+- AlarmManager
 
-Базы данных
-PostgreSQL
+### Frontend
 
-SQL
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Работа с формами
+- Обработка состояний
+- Запросы к REST API
+- Telegram Mini App
 
-Проектирование таблиц и связей
+### Тестирование
 
-CRUD-операции
+- JUnit 5
+- Mockito
+- Интеграционные тесты
+- Функциональное тестирование собственных приложений
+- Тестирование REST API через Postman
+- Unit-тесты для ViewModel (JUnit, Mockito, InstantTaskExecutorRule)
 
-Проверка данных SQL-запросами
+### Инструменты и DevOps
 
-Мобильная разработка
-Android (Java)
+- Docker
+- Docker Compose
+- Git
+- GitHub
+- GitLab
+- Maven
+- Gradle
+- IntelliJ IDEA
+- Android Studio
+- Visual Studio Code
+- Postman
+- Swagger / OpenAPI
 
-Android Studio
+---
 
-XML Layouts
+## 📫 Контакты
 
-Material Design 3
+- Telegram: [@Olga_O_DEG](https://t.me/Olga_O_DEG)
+- Email: olga.olegovna.603@list.ru
+- LinkedIn: [Olga Degtyareva](https://www.linkedin.com/in/olga-degtyareva-455471370/)
+- Портфолио: https://degtuareva.github.io/portfolio/
 
-RecyclerView
-
-Room (SQLite)
-
-Retrofit
-
-Hilt (Dagger)
-
-FCM (Firebase Cloud Messaging)
-
-BiometricPrompt
-
-MPAndroidChart
-
-SharedPreferences
-
-AlarmManager
-
-Frontend
-React
-
-JavaScript
-
-HTML5
-
-CSS3
-
-Работа с формами
-
-Обработка состояний
-
-Запросы к REST API
-
-Telegram Mini App
-
-Тестирование
-JUnit 5
-
-Mockito
-
-Интеграционные тесты
-
-Функциональное тестирование собственных приложений
-
-Тестирование REST API через Postman
-
-Unit-тесты для ViewModel (JUnit, Mockito, InstantTaskExecutorRule)
-
-Инструменты и DevOps
-Docker
-
-Docker Compose
-
-Git
-
-GitHub
-
-GitLab
-
-Maven
-
-Gradle
-
-IntelliJ IDEA
-
-Android Studio
-
-Visual Studio Code
-
-Postman
-
-Swagger / OpenAPI
-
-📫 Контакты
-Telegram: @Olga_O_DEG
-
-Email: olga.olegovna.603@list.ru
-
-LinkedIn: Olga Degtyareva
-
-Портфолио: https://degtuareva.github.io/portfolio/
-
-</div> 
+</div>
